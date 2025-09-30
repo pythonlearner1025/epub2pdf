@@ -1,0 +1,4 @@
+# This project has no Python dependencies
+# External dependencies (installed via Homebrew):
+# - pandoc
+# - mactex (for xelatex)
